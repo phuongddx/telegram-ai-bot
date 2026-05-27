@@ -1,0 +1,23 @@
+{
+  "keys": [
+    "sk-ds2-your-api-key"
+  ],
+  "api_keys": [
+    {
+      "key": "sk-ds2-your-api-key",
+      "name": "Telegram Bot",
+      "remark": "Key cho bot kết nối"
+    }
+  ],
+  "accounts": [
+    {
+      "name": "DeepSeek Account",
+      "email": "your-email@example.com",
+      "password": "your-password"
+    }
+  ],
+  "server": {
+    "host": "127.0.0.1",
+    "port": 5001
+  }
+}
